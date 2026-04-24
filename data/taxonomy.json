@@ -1,0 +1,8 @@
+{
+  "id": "entitlement.fishing-license.v1",
+  "function": "Entitlement & Permitting",
+  "domain": "Fisheries / Natural Resources",
+  "stack": "Python, Postgres, REST",
+  "description": "Issues and verifies fishing licenses based on vessel registry",
+  "ebd_compliant": true
+}
